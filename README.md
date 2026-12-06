@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58A6FF&height=200&section=header&text=FreezeezyPeak&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Code%20%E2%80%A2%20Create%20%E2%80%A2%20Open%20Source&descAlignY=60&descSize=18" width="100%" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=58A6FF&center=true&vCenter=true&width=500&lines=Games+Developer;Open+Source+Projects;Creative+Coding;Simple+Apps+Creator;Learning+New+Things" />
 
 <br>
@@ -12,15 +14,26 @@
 
 ### `Code • Create • Open Source`
 
+<p align="center">
+  <a href="https://freezeezypeak-web.freezeezypeak.workers.dev/"><img src="https://img.shields.io/badge/Web-FreezeezyPeak-58A6FF?style=for-the-badge&logo=cloudflare&logoColor=white" /></a>
+  <a href="https://www.youtube.com/@FreezeezyPeak"><img src="https://img.shields.io/badge/YouTube-FreezeezyPeak-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="https://github.com/FreezeezyPeak-StudioDev"><img src="https://img.shields.io/badge/GitHub-Studio-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://addons.mozilla.org/es-ES/firefox/user/20170408/"><img src="https://img.shields.io/badge/Firefox-Add--ons-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" /></a>
+</p>
+
 </div>
 
 ---
+
+<div align="center">
 
 > "Code, creativity and open projects."
 
 <p align="center">
   <a href="#es">🇪🇸 Español</a> &nbsp;|&nbsp; <a href="#en">🇺🇸 English</a>
 </p>
+
+</div>
 
 ---
 
@@ -33,24 +46,22 @@ Soy un programador que disfruta crear programas, juegos, apps simples y proyecto
 
 Soy desarrollador de juegos y creador de software independiente. Trabajo con múltiples tecnologías y plataformas:
 
-**Lenguajes:** C#, C++, HTML, GDScript, Java, TypeScript, Python
+**Lenguajes:** `C#` · `C++` · `HTML` · `GDScript` · `Java` · `TypeScript` · `Python`
 
 **Creo:** Juegos, apps, extensiones Firefox, proyectos web y herramientas de desarrollo.
 
-**Canal de YouTube:** [youtube.com/@FreezeezyPeak](https://www.youtube.com/@FreezeezyPeak)
-
-**GitHub del estudio:** [github.com/FreezeezyPeak-StudioDev](https://github.com/FreezeezyPeak-StudioDev)
-
-**GitHub personal:** [github.com/JarvioLopez](https://github.com/JarvioLopez)
+| Enlace | Dirección |
+|---|---|
+| **Sitio web** | [freezeezypeak-web.freezeezypeak.workers.dev](https://freezeezypeak-web.freezeezypeak.workers.dev/) |
+| **Canal de YouTube** | [youtube.com/@FreezeezyPeak](https://www.youtube.com/@FreezeezyPeak) |
+| **GitHub del estudio** | [github.com/FreezeezyPeak-StudioDev](https://github.com/FreezeezyPeak-StudioDev) |
+| **GitHub personal** | [github.com/JarvioLopez](https://github.com/JarvioLopez) |
 
 ### Proyectos
 
-- Juegos
-- Apps simples
-- Extensiones Firefox
-- Proyectos web
-- Herramientas
-- Experimentos y pruebas
+| Juegos | Apps simples | Extensiones Firefox |
+|:---:|:---:|:---:|
+| Proyectos web | Herramientas | Experimentos y pruebas |
 
 ### Tecnologías
 
@@ -63,6 +74,12 @@ Soy desarrollador de juegos y creador de software independiente. Trabajo con mú
   <img src="https://github.com/FreezeezyPeak-StudioDev/NEXUM-EXTINCTION-DEMO/blob/main/MonoGame_Logo.svg.webp?raw=true" width="100">
   <br>
   <a href="https://community.monogame.net/">MonoGame</a> (Código Abierto)
+</p>
+
+### Estadísticas
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JarvioLopez&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 ### Objetivo
@@ -82,24 +99,22 @@ I'm a programmer who enjoys creating programs, games, simple apps and free open 
 
 I'm a game developer and independent software creator. I work with multiple technologies and platforms:
 
-**Languages:** C#, C++, HTML, GDScript, Java, TypeScript, Python
+**Languages:** `C#` · `C++` · `HTML` · `GDScript` · `Java` · `TypeScript` · `Python`
 
 **I Create:** Games, apps, Firefox extensions, web projects and development tools.
 
-**YouTube Channel:** [youtube.com/@FreezeezyPeak](https://www.youtube.com/@FreezeezyPeak)
-
-**Studio GitHub:** [github.com/FreezeezyPeak-StudioDev](https://github.com/FreezeezyPeak-StudioDev)
-
-**Personal GitHub:** [github.com/JarvioLopez](https://github.com/JarvioLopez)
+| Link | Address |
+|---|---|
+| **Website** | [freezeezypeak-web.freezeezypeak.workers.dev](https://freezeezypeak-web.freezeezypeak.workers.dev/) |
+| **YouTube Channel** | [youtube.com/@FreezeezyPeak](https://www.youtube.com/@FreezeezyPeak) |
+| **Studio GitHub** | [github.com/FreezeezyPeak-StudioDev](https://github.com/FreezeezyPeak-StudioDev) |
+| **Personal GitHub** | [github.com/JarvioLopez](https://github.com/JarvioLopez) |
 
 ### Projects
 
-- Games
-- Simple apps
-- Firefox extensions
-- Web projects
-- Tools
-- Experiments and tests
+| Games | Simple apps | Firefox extensions |
+|:---:|:---:|:---:|
+| Web projects | Tools | Experiments and tests |
 
 ### Technologies
 
@@ -114,6 +129,12 @@ I'm a game developer and independent software creator. I work with multiple tech
   <a href="https://community.monogame.net/">MonoGame</a> (Open Source)
 </p>
 
+### Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JarvioLopez&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
 ### Goal
 
 Learn, experiment and share free projects with other people.
@@ -122,10 +143,17 @@ Learn, experiment and share free projects with other people.
 
 ---
 
-<p align="center">
-  <strong>Made by Freezeezy Peak</strong><br>
-  <a href="https://github.com/FreezeezyPeak-StudioDev">GitHub</a> |
-  <a href="https://github.com/JarvioLopez">Personal GitHub</a> |
-  <a href="https://www.youtube.com/@FreezeezyPeak">YouTube</a> |
-  <a href="https://addons.mozilla.org/es-ES/firefox/user/20170408/">Firefox Add-ons</a>
-</p>
+<div align="center">
+
+<strong>Made by Freezeezy Peak</strong><br>
+<a href="https://freezeezypeak-web.freezeezypeak.workers.dev/">Web</a> |
+<a href="https://github.com/FreezeezyPeak-StudioDev">GitHub</a> |
+<a href="https://github.com/JarvioLopez">Personal GitHub</a> |
+<a href="https://www.youtube.com/@FreezeezyPeak">YouTube</a> |
+<a href="https://addons.mozilla.org/es-ES/firefox/user/20170408/">Firefox Add-ons</a>
+
+<!-- dmFjdXVtX3N0YXRlID0gRkFMU0U= -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58A6FF&height=120&section=footer" width="100%" />
+
+</div>
